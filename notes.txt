@@ -1,0 +1,6 @@
+DOCType html=it says what kind of document it is been created
+<html>root tag
+head ,body
+
+head=it contains meta information about the webpage
+<meta><link><title>
